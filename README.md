@@ -6,7 +6,9 @@ AppointEase — Online Appointment Booking System (SRE Report)
 Final Software Requirements Engineering (SRE) report completed at AIUB (Summer 25–26, Sec A).
 
 My Role: Frontend & UI/UX Developer
+
 Team: Mahamudul Hasan Mahin, MD. Shafayet Hossain, Sabbir Ahmed
+
 Industry Review: Niloy Roy (Project Manager, Rainbow Themes)
 
 What's Inside
